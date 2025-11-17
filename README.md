@@ -33,7 +33,8 @@ Trains the **BRAIN model** to classify OCR-extracted dimensional values into:
 - Width
 - Depth
 
-![src]()
+![src](https://github.com/rahulrao9/Amazon-ML-Dimension_Predictions/blob/main/imgs/img1.png)
+![src](https://github.com/rahulrao9/Amazon-ML-Dimension_Predictions/blob/main/imgs/img2.png)
 
 
 The model uses:
