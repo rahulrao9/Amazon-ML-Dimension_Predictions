@@ -1,4 +1,4 @@
-# Amazon ML Hack – Automated Measurement Extraction from Product Images
+# Amazon ML– Automated Measurement Extraction from Product Images
 
 This repository provides a complete, end-to-end system for extracting **physical and technical product measurements** (height, width, depth, weight, voltage, etc.) from Amazon product images using a hybrid pipeline of **OCR**, **computer vision**, **unit parsing**, and a custom neural architecture called **BRAIN** (Bilinear Reasoning Attention Integration Network).
 
